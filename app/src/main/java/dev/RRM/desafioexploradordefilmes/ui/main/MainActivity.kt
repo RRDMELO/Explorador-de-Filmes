@@ -60,7 +60,7 @@ class MainActivity : ComponentActivity() {
                                 }
                             )
                         }
-                    ) { paddingValues ->
+                    ) {
                         NavHost(
                             navController = navController,
                             startDestination = "populares",

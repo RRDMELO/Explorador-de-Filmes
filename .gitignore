@@ -3,6 +3,7 @@
 # ============================================
 .gradle/
 build/
+**/build/
 .gradletasknamecache
 
 # ============================================
@@ -17,8 +18,11 @@ local.properties
 # ============================================
 .idea/
 *.iml
+*.ipr
+*.iws
 *.apk
 *.ap_
+*.aab
 *.dex
 .codeanalyzer
 
@@ -42,8 +46,14 @@ bin/
 gen/
 obj/
 captures/
-.externalNativeBuild
-.cxx
+.externalNativeBuild/
+.cxx/
+**/.externalNativeBuild/
+**/.cxx/
+
+# Kotlin/Compose build caches
+.kotlin/
+**/.kotlin/
 
 # ============================================
 # IDE
@@ -64,6 +74,9 @@ captures/
 test-results/
 tmp/
 *.tmp
+
+# Local tooling folders
+.sixth/
 
 # ============================================
 # Sensitive files

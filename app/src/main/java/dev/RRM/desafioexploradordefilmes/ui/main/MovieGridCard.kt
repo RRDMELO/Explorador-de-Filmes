@@ -30,7 +30,7 @@ import androidx.compose.ui.unit.dp
 import coil.compose.AsyncImage
 import dev.RRM.desafioexploradordefilmes.data.model.Movie
 import dev.RRM.desafioexploradordefilmes.ui.theme.DesafioExploradorDeFilmesTheme
-import dev.RRM.desafioexploradordefilmes.utils.formatDateString
+import java.util.Locale
 
 @Composable
 fun MovieGridCard(
@@ -40,6 +40,8 @@ fun MovieGridCard(
     isFavorite: Boolean = false,
     onFavoriteClick: () -> Unit = {}
 ) {
+    val releaseYear = movie.releaseDate.takeIf { it.length >= 4 }?.substring(0, 4) ?: movie.releaseDate
+
     Card(
         modifier = modifier
             .fillMaxWidth()
@@ -100,7 +102,7 @@ fun MovieGridCard(
 
                 // Ano e Rating
                 Text(
-                    text = "⭐ ${String.format("%.1f", movie.voteAverage)} • ${formatDateString(movie.releaseDate).takeLast(4)}",
+                    text = "⭐ ${String.format(Locale.US, "%.1f", movie.voteAverage)} • $releaseYear",
                     style = MaterialTheme.typography.bodySmall,
                     color = Color.White,
                     maxLines = 1,
