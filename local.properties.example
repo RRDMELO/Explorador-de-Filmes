@@ -1,0 +1,15 @@
+# local.properties - EXEMPLO
+# Este arquivo contém configurações locais e NÃO deve ser versionado no git
+#
+# INSTRUÇÕES:
+# 1. Copie este arquivo como "local.properties" (sem .example)
+# 2. Adicione sua chave de API do TMDB
+# 3. NÃO faça commit do arquivo local.properties
+
+# SDK do Android (configure o caminho onde seu SDK está instalado)
+sdk.dir=/Users/seu_usuario/Library/Android/sdk
+
+# Chave de API do TMDB
+# Obtenha em: https://www.themoviedb.org/settings/api
+API_KEY=sua_chave_de_api_aqui
+
