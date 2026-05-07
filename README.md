@@ -1,5 +1,7 @@
 # 🎬 Explorador de Filmes
 
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/) [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose) [![Android](https://img.shields.io/badge/Android-minSdk%2024-3DDC84?logo=android&logoColor=white)](https://developer.android.com/) [![Gradle](https://img.shields.io/badge/Gradle-02303A?logo=gradle&logoColor=white)](https://gradle.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Um aplicativo Android desenvolvido em **Kotlin com Jetpack Compose** que permite explorar, buscar e favoritar filmes usando a API do **The Movie Database (TMDB)**.
 
 Este é um projeto desafio da **RocketSeat** que demonstra boas práticas de desenvolvimento Android moderno.
@@ -60,26 +62,14 @@ app/src/main/java/dev/RRM/desafioexploradordefilmes/
 
 ## 🎨 Design
 
-### Paleta de Cores
-- **Fundo Principal:** `#1A1B2D` (Roxo Escuro)
-- **Texto Primário:** `#FFFFFF` (Branco)
-- **Surface (Cards):** `#3D0052` (Roxo Médio)
-- **Rating:** `#FFD700` (Ouro/Amarelo)
-
-### Layout de Cards
-```
-┌──────────────────┐
-│  ❤️ (Favorito)   │
-│ [PÔSTER GRANDE]  │
-│                  │
-│ ┌──────────────┐ │
-│ │ Título Filme │ │ ← Overlay com gradiente
-│ │ ⭐ 7.5 • 2025│ │
-│ └──────────────┘ │
-└──────────────────┘
-```
-
 ---
+
+## 📸 Screenshots
+
+| Tela inicial | Busca | Busca (resultado) | Favoritos |
+|---|---|---|---|
+| ![Tela inicial](img/Tela.jpg) | ![Busca](img/Busca.jpg) | ![Busca finalizada](img/BuscaFinalizada.jpg) | ![Favoritos](img/Favoritos.jpg) |
+
 
 ## 🚀 Como Executar
 
